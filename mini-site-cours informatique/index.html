@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mini-site — Cours d'informatique</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="title">Mini-site — Cours d'informatique</div>
+      <div class="small">Guide étape par étape — version fichiers séparés</div>
+    </div>
+  </header>
+
+  <div class="container layout">
+    <aside>
+      <div class="checklist">
+        <strong>Checklist rapide :</strong>
+        <ol>
+          <li>Planifier les leçons</li>
+          <li>Rédiger 5 premières leçons</li>
+          <li>Tester en ouvrant ce fichier dans le navigateur</li>
+          <li>Déployer (GitHub Pages / Netlify)</li>
+        </ol>
+      </div>
+
+      <div style="margin-bottom:10px">
+        <input id="searchInput" placeholder="Rechercher une leçon..." oninput="filterLessons()">
+      </div>
+
+      <div id="lessonList"></div>
+
+      <hr>
+      <div>
+        <details>
+          <summary>Ajouter une nouvelle leçon</summary>
+          <form id="addLessonForm">
+            <input id="newTitle" placeholder="Titre de la leçon" required>
+            <textarea id="newContent" rows="6" placeholder="Contenu HTML (p, ul, pre...)" required></textarea>
+            <div class="row">
+              <button class="btn" type="submit">Ajouter</button>
+              <button type="button" class="btn ghost" onclick="resetForm()">Annuler</button>
+            </div>
+          </form>
+        </details>
+      </div>
+
+      <footer>Conseil : sauvegarder souvent. Faire une copie avant d'éditer.</footer>
+    </aside>
+
+    <main>
+      <div class="row-between">
+        <div>
+          <h2 id="lessonTitle">Bienvenue</h2>
+          <div class="meta">Sélectionne une leçon à gauche pour voir le contenu</div>
+        </div>
+        <button class="btn" onclick="downloadCurrentLesson()">Télécharger la leçon</button>
+      </div>
+
+      <hr>
+      <div id="lessonContent">
+        <p>Ce mini-site contient des leçons exemples et un petit éditeur pour en ajouter.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+<p><a href="lecon1.html">📘 Aller à la Leçon 1 : Qu'est-ce qu'un ordinateur ?</a></p>
+<p><a href="lecon2.html">📘 Aller à la Leçon 2 : Les périphériques d’un ordinateur</a></p>
+<p><a href="lecon3.html">📘 Aller à la Leçon 3 : Introduction à Python</a></p>
+<p><a href="lecon4.html">📘 Aller à la Leçon 4 : Le binaire</a></p>
+<p><a href="lecon5.html">📘 Aller à la Leçon 5 : Opérations et conversions en binaire</a></p>
+<p><a href="lecon6.html">📘 Aller à la Leçon 6 : Convertisseur Décimal / Binaire</a></p>
+<p><a href="lecon7.html">📘 Aller à la Leçon 7 : Opérations binaires et applications</a></p>
+<p><a href="lecon8.html">📘 Aller à la Leçon 8 : Représentation des données en binaire</a></p>
+<p><a href="lecon9.html">📘 Aller à la Leçon 9 : Opérations logiques en binaire</a></p>
+<p><a href="lecon10.html">📘 Aller à la Leçon 10 : Mini-projet pratique sur le binaire</a></p>
+

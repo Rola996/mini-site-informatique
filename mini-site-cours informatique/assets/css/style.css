@@ -1,0 +1,23 @@
+:root{--accent:#1f6feb; --bg:#f7f9fc; --card:#ffffff; --muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial; margin:0; background:var(--bg); color:#0f172a}
+header{background:linear-gradient(90deg,var(--accent),#2dd4bf); color:white; padding:18px}
+.container{max-width:1100px; margin:20px auto; padding:0 16px}
+.title{font-size:20px; font-weight:700}
+.layout{display:grid; grid-template-columns:280px 1fr; gap:20px}
+aside, main{background:var(--card); padding:14px; border-radius:10px; box-shadow:0 2px 6px rgba(2,6,23,.06)}
+.lesson-btn{display:block; width:100%; text-align:left; padding:8px 10px; margin:6px 0; border-radius:6px; background:#f1f5f9; border:1px solid #e2e8f0; cursor:pointer}
+.lesson-btn:hover{background:#e6eefc}
+.active{background:var(--accent); color:white}
+h2{margin-top:0}
+.meta{color:var(--muted); font-size:13px}
+form input, form textarea{width:100%; padding:8px; margin:6px 0; border-radius:6px; border:1px solid #d1d5db}
+.row{display:flex; gap:10px}
+.row-between{display:flex; justify-content:space-between; align-items:center}
+footer{margin-top:16px; text-align:center; color:var(--muted); font-size:13px}
+pre{background:#0b1220; color:#d1fae5; padding:10px; border-radius:6px; overflow:auto}
+@media (max-width:800px){.layout{grid-template-columns:1fr} aside{order:2} main{order:1}}
+.checklist{font-size:14px; margin-bottom:10px}
+.small{font-size:13px; color:var(--muted)}
+.btn{background:var(--accent); color:white; padding:8px 12px; border-radius:6px; border:none; cursor:pointer}
+.btn.ghost{background:transparent; color:var(--accent); border:1px solid var(--accent)}

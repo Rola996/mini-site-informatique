@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Leçon 10 - Mini-projet binaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Leçon 10 : Mini-projet pratique sur le binaire</h1>
+
+    <p>Dans ce mini-projet, tu vas utiliser tout ce que tu as appris sur le binaire :</p>
+    <ul>
+        <li>Conversion décimal ↔ binaire</li>
+        <li>Addition, soustraction, multiplication en binaire</li>
+        <li>Opérations logiques : AND, OR, NOT</li>
+    </ul>
+
+    <h2>1. Convertisseur interactif</h2>
+    <input type="number" id="decimalInput" placeholder="Entrez un nombre décimal">
+    <button onclick="decimalToBinary()">Décimal → Binaire</button>
+    <p id="binaryResult"></p>
+
+    <input type="text" id="binaryInput" placeholder="Entrez un nombre binaire">
+    <button onclick="binaryToDecimal()">Binaire → Décimal</button>
+    <p id="decimalResult"></p>
+
+    <h2>2. Opérations binaires</h2>
+    <p>Effectue une addition, soustraction ou multiplication :</p>
+    <input type="text" id="bin1" placeholder="Premier nombre binaire">
+    <input type="text" id="bin2" placeholder="Deuxième nombre binaire">
+    <select id="operation">
+        <option value="add">Addition</option>
+        <option value="subtract">Soustraction</option>
+        <option value="multiply">Multiplication</option>
+        <option value="and">AND</option>
+        <option value="or">OR</option>
+    </select>
+    <button onclick="calculateBinary()">Calculer</button>
+    <p id="operationResult"></p>
+
+    <script>
+        function decimalToBinary() {
+            let decimal = document.getElementById('decimalInput').value;
+            if(decimal === "") { alert("Entrez un nombre décimal !"); return; }
+            let binary = Number(decimal).toString(2);
+            document.getElementById('binaryResult').innerText = "Binaire : " + binary;
+        }
+
+        function binaryToDecimal() {
+            let binary = document.getElementById('binaryInput').value;
+            if(!/^[01]+$/.test(binary)) { alert("Entrez un nombre binaire valide !"); return; }
+            let decimal = parseInt(binary, 2);
+            document.getElementById('decimalResult').innerText = "Décimal : " + decimal;
+        }
+
+        function calculateBinary() {
+            let a = document.getElementById('bin1').value;
+            let b = document.getElementById('bin2').value;
+            let op = document.getElementById('operation').value;
+            if(!/^[01]+$/.test(a) || !/^[01]+$/.test(b)) { alert("Entrez des nombres binaires valides !"); return; }
+
+            let decA = parseInt(a, 2);
+            let decB = parseInt(b, 2);
+            let result;
+
+            switch(op) {
+                case "add": result = decA + decB; break;
+                case "subtract": result = decA - decB; break;
+                case "multiply": result = decA * decB; break;
+                case "and": result = decA & decB; break;
+                case "or": result = decA | decB; break;
+            }
+
+            let binaryResult = result.toString(2);
+            document.getElementById('operationResult').innerText = `Décimal : ${result}, Binaire : ${binaryResult}`;
+        }
+    </script>
+
+    <p><a href="index.html">⬅ Retour à l'accueil</a></p>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Leçon 5 - Opérations en binaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Leçon 5 : Opérations et conversions en binaire</h1>
+
+    <h2>1. Rappel : le système binaire</h2>
+    <p>Le binaire n’utilise que deux chiffres : <strong>0</strong> et <strong>1</strong>.  
+    Chaque chiffre est appelé <strong>bit</strong>.</p>
+
+    <h2>2. Conversion décimal → binaire</h2>
+    <p>Méthode : diviser le nombre par 2 et noter les restes de bas en haut.</p>
+    <ul>
+        <li>Exemple : 13 en binaire</li>
+        <pre><code>13 ÷ 2 = 6 reste 1
+6 ÷ 2 = 3 reste 0
+3 ÷ 2 = 1 reste 1
+1 ÷ 2 = 0 reste 1
+
+Résultat : 1101</code></pre>
+    </ul>
+
+    <h2>3. Conversion binaire → décimal</h2>
+    <p>On multiplie chaque bit par 2 puissance position (de droite à gauche).</p>
+    <ul>
+        <li>Exemple : 1011 en décimal</li>
+        <pre><code>1*2^3 + 0*2^2 + 1*2^1 + 1*2^0
+= 8 + 0 + 2 + 1
+= 11</code></pre>
+    </ul>
+
+    <h2>4. Opérations simples en binaire</h2>
+    <p>On peut additionner des nombres binaires :</p>
+    <ul>
+        <li>Exemple : 101 + 11</li>
+        <pre><code>  101
++  011
+------
+  1000  (en décimal : 5 + 3 = 8)</code></pre>
+        <li>Exemple : 1100 + 1010</li>
+        <pre><code>  1100
++ 1010
+------
+ 10110  (en décimal : 12 + 10 = 22)</code></pre>
+    </ul>
+
+    <h2>5. Exercices pratiques</h2>
+    <p>Convertir les nombres suivants et calculer :</p>
+    <ol>
+        <li>Décimal 7 → binaire</li>
+        <li>Décimal 9 → binaire</li>
+        <li>Binaire 1010 → décimal</li>
+        <li>Binaire 1111 + 10 → décimal et binaire</li>
+    </ol>
+
+    <h2>6. Corrigé des exercices</h2>
+    <ol>
+        <li>7 → 111</li>
+        <li>9 → 1001</li>
+        <li>1010 → 10</li>
+        <li>1111 + 10 = 1111 + 0010 = 10001 → décimal : 15 + 2 = 17</li>
+    </ol>
+
+    <p><a href="index.html">⬅ Retour à l'accueil</a></p>
+</body>
+</html>

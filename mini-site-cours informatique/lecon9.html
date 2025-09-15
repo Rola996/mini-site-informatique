@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Leçon 9 - Opérations logiques en binaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Leçon 9 : Opérations logiques en binaire</h1>
+
+    <h2>1. Rappel : le binaire</h2>
+    <p>Le binaire utilise seulement <strong>0</strong> et <strong>1</strong>.  
+    Ces valeurs sont utilisées pour effectuer des opérations logiques.</p>
+
+    <h2>2. Les opérations logiques principales</h2>
+    <ul>
+        <li><strong>ET (AND)</strong> : le résultat est 1 seulement si les deux bits sont 1.</li>
+        <li><strong>OU (OR)</strong> : le résultat est 1 si au moins un bit est 1.</li>
+        <li><strong>NON (NOT)</strong> : inverse le bit (0 devient 1, 1 devient 0).</li>
+    </ul>
+
+    <h2>3. Table de vérité</h2>
+    <h3>ET (AND)</h3>
+    <pre><code>
+A B | A AND B
+0 0 | 0
+0 1 | 0
+1 0 | 0
+1 1 | 1
+    </code></pre>
+
+    <h3>OU (OR)</h3>
+    <pre><code>
+A B | A OR B
+0 0 | 0
+0 1 | 1
+1 0 | 1
+1 1 | 1
+    </code></pre>
+
+    <h3>NON (NOT)</h3>
+    <pre><code>
+A | NOT A
+0 | 1
+1 | 0
+    </code></pre>
+
+    <h2>4. Exemples pratiques</h2>
+    <ul>
+        <li>1010 AND 1100 = 1000</li>
+        <li>1010 OR 1100 = 1110</li>
+        <li>NOT 1010 = 0101</li>
+    </ul>
+
+    <h2>5. Exercices pratiques</h2>
+    <ol>
+        <li>1011 AND 1101 = ?</li>
+        <li>1001 OR 0110 = ?</li>
+        <li>NOT 1110 = ?</li>
+    </ol>
+
+    <h2>6. Corrigé des exercices</h2>
+    <ol>
+        <li>1011 AND 1101 = 1001</li>
+        <li>1001 OR 0110 = 1111</li>
+        <li>NOT 1110 = 0001</li>
+    </ol>
+
+    <p><a href="index.html">⬅ Retour à l'accueil</a></p>
+</body>
+</html>
